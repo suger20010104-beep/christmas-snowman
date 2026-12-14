@@ -127,7 +127,7 @@ document.getElementById('lform').onsubmit=async e=>{
  e.preventDefault();const msg=document.getElementById('lmsg');msg.textContent='확인 중…';
  try{
   const r=await fetch('/api/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({nick:document.getElementById('lnick').value,pw:document.getElementById('lpw').value})});
-  if(!r.ok){msg.textContent=r.status===401?'비밀번호가 달라요. 처음이라면 이미 사용 중인 닉네임이에요.':r.status===429?'여러 번 틀렸어요. 10분 뒤에 다시 해주세요.':'닉네임과 비밀번호를 확인해 주세요.';return}
+  if(!r.ok){msg.textContent=r.status===401?'비밀번호가 달라요. 처음이라면 이미 사용 중인 닉네임이에요.':r.status===429?'여러 번 틀렸어요. 10분 뒤에 다시 해주세요.':r.status===400?'닉네임은 12자 이내, 비밀번호는 4자 이상이에요.':r.status===503?'D1 연결(DB 바인딩)이 안 되어 있어요.':'서버 오류예요. (코드 '+r.status+')';return}
   localStorage.setItem('auth',JSON.stringify(await r.json()));location.reload();
  }catch(err){msg.textContent='접속하지 못했어요. 잠시 후 다시 시도해 주세요.'}
 };
