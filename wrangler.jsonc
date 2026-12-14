@@ -1,0 +1,13 @@
+{
+  "name": "advent-calendar",
+  "main": "public/_worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "여기에_D1_이름", "database_id": "여기에_D1_ID" }
+  ],
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["Tree"] },
+    { "tag": "v2", "deleted_classes": ["Tree"] }
+  ]
+}
