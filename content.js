@@ -3,7 +3,7 @@
 const YEAR = 2026;
 const CONTENT = {
  20:{type:"quiz",title:"OX 퀴즈쇼",qs:[
-  {q:"우리 밴드 눈사람은 짱구이다.",a:true},
+  {q:"우리 밴드 관리인은 루돌프다.",a:false},
   {q:"우리 밴드 폐장일은 크리스마스다.",a:false},
   {q:"우리 밴드 외부지 모양은 눈사람이다.",a:false},
   {q:"우리 밴드 첫 에스크 질문은 자기소개다.",a:true},
