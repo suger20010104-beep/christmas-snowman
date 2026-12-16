@@ -11,7 +11,7 @@ const CONTENT = {
   {q:"우리 밴드 미캐신자들은 썰매에 타고 있다.",a:true}],
   gift:{title:"크리스마스 오너먼트 3종",random:3}},
  21:{type:"tower",title:"50:50 타워"},
- 22:{type:"sub",title:"주관식 퀴즈쇼",intro:"오, 친구 어서오세요. 크리스마스 공간의 느낌이라니 좋지 않나요? 지금부터 제가 내는 퀴즈를 맞추시면 선물을 드리지요!",gift:{title:"크리스마스 오너먼트 2종",random:2},qs:[
+ 22:{type:"sub",title:"주관식 퀴즈쇼",intro:"어서 와, 벌써 크리스마스라 기분 좋다. 이번 문제는 주관식이니까 잘 적어서 선물 받아가.",gift:{title:"크리스마스 오너먼트 2종",random:2},qs:[
   {q:"우리 밴드 에스크 앨범 이름은?",ok:["dearsanta"]},
   {q:"크리스마스(Christmas)의 라틴어 뜻은?",ok:["그리스도의미사","그리스도미사","christmass","christsmass"]},
   {q:"우리 밴드 피드 앨범 이름은?",ok:["santatellme"]}]},
