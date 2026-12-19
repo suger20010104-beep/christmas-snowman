@@ -17,5 +17,5 @@ const CONTENT = {
   {q:"우리 밴드 피드 앨범 이름은?",ok:["santatellme"]}]},
  23:{type:"jump",title:"산타 점프",gift:{title:"크리스마스 오너먼트 2종",random:2}},
  24:{type:"match",title:"카드 짝맞추기",gift:{title:"크리스마스 오너먼트 2종",random:2}},
- 25:{type:"gift",emoji:"🎄",title:"메리 크리스마스🎅",text:"즐거운 성탄절 되세요.\n남은 한 해도 잘 보내고, 27일까지 잘 부탁해요~☃️"}
+ 25:{type:"gift",emoji:"🎄",title:"메리 크리스마스🎅",text:"즐거운 성탄절 되세요.\n남은 한 해도 잘 보내고, 마지막 날까지 잘 부탁해요~☃️"}
 };
